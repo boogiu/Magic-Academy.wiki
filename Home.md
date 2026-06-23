@@ -18,3 +18,4 @@
 | [시설 시스템](Facility-System) | 시설 목록, 건설/확장 규칙 |
 | [졸업 & 평판](Graduation-System) | 졸업 판정, 평판 연산, 뉴스 이벤트 |
 | [개발 로드맵](Roadmap) | Phase별 주차 단위 태스크 |
+| [브랜치 & 커밋 규칙](Contributing) | 브랜치 구조, 커밋 메시지 규칙 |
