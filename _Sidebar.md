@@ -16,6 +16,12 @@
 
 ---
 
+**개발 문서**
+ 
+- [네이밍 컨벤션](https://github.com/boogiu/Magic-Academy/blob/develop_project.v2/docs/naming-convention.md)
+
+---
+
 [📄 README](https://github.com/boogiu/Magic-Academy)
 [🐛 Issues](https://github.com/boogiu/Magic-Academy/issues)
 [📌 Milestones](https://github.com/boogiu/Magic-Academy/milestones)
