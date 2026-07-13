@@ -41,5 +41,5 @@ Magic Academy는 폐교 위기의 마법학교를 맡은 교장이 되어 학생
 
 **개발 문서**
  
-- [네이밍 컨벤션](https://github.com/boogiu/Magic-Academy/blob/develop_project.v2/docs/naming-convention.md)
+- [네이밍 컨벤션](https://github.com/boogiu/Magic-Academy/tree/develop_project.v2/docs/naming-convention.md)
 
