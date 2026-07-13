@@ -16,6 +16,6 @@
 
 ---
 
-[📄 README](../../blob/main/README.md)
-[🐛 Issues](../../issues)
-[📌 Milestones](../../milestones)
+[📄 README](https://github.com/boogiu/Magic-Academy)
+[🐛 Issues](https://github.com/boogiu/Magic-Academy/issues)
+[📌 Milestones](https://github.com/boogiu/Magic-Academy/milestones)
