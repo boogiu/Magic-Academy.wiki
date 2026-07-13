@@ -29,6 +29,10 @@ Magic Academy는 폐교 위기의 마법학교를 맡은 교장이 되어 학생
 - [졸업생 시스템](Graduate-System) *(작성 예정)*
 - [외부 조직 및 라이벌 학교](Organizations-and-Rival-School) *(작성 예정)*
 
+## 컨셉 이미지
+![메인 컨셉](images/MainConcept.png)
+![보고서 컨셉](images/ReportConcept.png)
+
 ## 문서화 원칙
 
 - 각 페이지는 구현 이전이 아니라 **구현과 함께 채워집니다**. 실제 구현 없이 미리 확정된 문서는 대부분 다시 고쳐야 하기 때문입니다.
