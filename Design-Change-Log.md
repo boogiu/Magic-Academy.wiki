@@ -7,7 +7,7 @@
 | 시점 | 변경 내용 | 브랜치 | 상태 |
 |------|-----------|--------|------|
 | v1 | 2D 탑다운, 학교 공간 확장형 경영 게임 | [`develop_project.v1`](https://github.com/boogiu/Magic-Academy/tree/develop_project.v1) | 보존 (개발 중단) |
-| v2 | 교장실 고정 화면, 데스크형 경영 게임 | `develop` | 진행 중 |
+| v2 | 교장실 고정 화면, 데스크형 경영 게임 |  [`develop_project.v2`](https://github.com/boogiu/Magic-Academy/tree/develop_project.v2)  | 진행 중 |
 
 ---
 
